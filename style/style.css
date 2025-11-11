@@ -1,0 +1,16 @@
+/* font */
+/* poppins font */
+*{
+  font-family: "Poppins", sans-serif;
+}
+
+/* siliguri font */
+.siliguri {
+  font-family: "Hind Siliguri", sans-serif;
+}
+
+.active{
+  background-color: #422ad5;
+  color: white;
+}
+
